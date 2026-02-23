@@ -1,0 +1,7 @@
+@import "tailwindcss";
+
+@tailwind utilities;
+@tailwind base;
+@tailwind components;
+
+@custom-variant dark (&:where(.dark, .dark *));
